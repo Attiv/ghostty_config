@@ -20,7 +20,7 @@ A Warp-like window search and switching feature for Ghostty terminal.
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/ghostty-window-switcher.git
+git clone https://github.com/Attiv/ghostty_config.git
 cd ghostty-window-switcher
 
 # Run installation script
@@ -60,7 +60,7 @@ gt "title"      # Set window title
 
 ```bash
 # 克隆仓库
-git clone https://github.com/your-username/ghostty-window-switcher.git
+git clone https://github.com/Attiv/ghostty_config.git
 cd ghostty-window-switcher
 
 # 运行安装脚本

@@ -16,7 +16,7 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/your-username/ghostty-window-switcher.git
+git clone https://github.com/Attiv/ghostty_config.git
 cd ghostty-window-switcher
 
 # 运行安装脚本
@@ -249,4 +249,4 @@ MIT License
 
 **享受高效的终端窗口管理体验！** 🎉
 
-如有问题，请查看 [NEW_USER_GUIDE.md](NEW_USER_GUIDE.md) 或提交 [Issue](https://github.com/your-username/ghostty-window-switcher/issues)。
+如有问题，请查看 [NEW_USER_GUIDE.md](NEW_USER_GUIDE.md) 或提交 [Issue](https://github.com/Attiv/ghostty_config/issues)。
