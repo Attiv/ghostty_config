@@ -1,0 +1,25 @@
+# 主题（内置几百款，用 ghostty +list-themes 查看）
+theme = Atom
+# theme = GitHub Light High Contrast
+# 字体大小
+font-size = 13
+
+# 字体族
+font-family = JetBrains Mono
+
+# 标签概览 - 显示所有标签的可视化界面
+keybind = super+shift+o=toggle_tab_overview
+
+# 命令面板 - 搜索和执行命令（默认已有 super+shift+p）
+keybind = super+shift+p=toggle_command_palette
+
+# 快速切换到上一个标签
+keybind = super+shift+bracket_left=previous_tab
+keybind = super+shift+bracket_right=next_tab
+
+# 设置标签标题（方便识别）
+keybind = super+shift+t=prompt_surface_title
+
+# 自定义窗口搜索快捷键 (Cmd+P)
+keybind = super+p=text:gs\n
+
